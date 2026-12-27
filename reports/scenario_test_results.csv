@@ -1,0 +1,12 @@
+Scenario,Initial Speed (km/h),Obstacle Type,Road Condition,Stopping Distance (m),Final Margin (m),Outcome
+Scenario 10: Crash Sensing & Emergency SOS,80.0,Crash Injection,Dry,Impact Event,0.0,AUTOMATIC eCALL DISPATCHED TO EMS
+Scenario 11: Combined Full-Safety Module Loop,75.0,Stationary & Blind-Spot Hazard,Wet (mu=0.50),52.59,3.41,AEB SAFE STOP & BSD STEERING INTERVENTION SUCCESS
+Scenario 1: Stationary Obstacle,60.0,Stationary,Dry,39.83,10.17,SAFE STOP VERIFIED
+Scenario 2: Moving Vehicle Ahead,80.0,Moving (35 km/h),Dry,18.11,26.89,ADAPTIVE BRAKING ENGAGED / SAFE MARGIN
+Scenario 3: Dry Road Emergency Braking,90.0,Stationary,Dry (mu=0.85),46.04,3.96,SAFE STOP VERIFIED
+Scenario 4: Wet Road Emergency Braking,70.0,Stationary,Wet (mu=0.50),45.33,4.67,ADAPTIVE EXTENDED BRAKING / SAFE STOP
+Scenario 5: Slippery Road Braking,50.0,Stationary,Slippery (mu=0.20),49.08,10.92,LOW-FRICTION ADAPTIVE SAFE STOP
+Scenario 6: Left Blind-Spot Approaching,60.0,Adjacent Vehicle,Dry,N/A (Monitoring),2.0,LEFT BLIND-SPOT HAZARD DETECTED
+Scenario 7: Right Blind-Spot Hazard,60.0,Adjacent Vehicle,Dry,N/A (Monitoring),1.5,RIGHT BLIND-SPOT HAZARD DETECTED
+Scenario 8: Unsafe Lane Change Intervention,60.0,Adjacent Vehicle,Dry,N/A (Lateral Assist),2.0,STEERING INTERVENTION PREVENTED COLLISION
+Scenario 9: Simulated Vehicle Collision,100.0,Stationary Wall,Dry,Collided,0.0,CRASH CONFIRMED (Delta-V: 0.0 km/h)
